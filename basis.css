@@ -1,0 +1,36 @@
+/* Gemeinsam: rosa Bingopapier, dunkelblauer Druck, Kugeln und Stempelfarbe */
+:root{--rosa:#ffb9cb;--druck:#1a2150;--papier:#fff;--gelb:#ffdf5e;--mint:#bdeccb;--himmel:#bfe0ff;--rot:#d9164a;
+--b:#2563d9;--i:#dd2c35;--n:#5b6177;--g:#14834a;--o:#e58a00;--kopf:'Bowlby One','Arial Black',sans-serif;--text:'Barlow Semi Condensed','Arial Narrow',Arial,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--rosa);color:var(--druck);font:500 18px/1.4 var(--text)}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-family:var(--kopf);font-weight:400;line-height:1.1}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:4px solid var(--b);outline-offset:3px}
+.kn{background:var(--papier);border:3px solid var(--druck);border-radius:10px;padding:.5em 1em;font-weight:700}
+.kn:active:not(:disabled){transform:translateY(2px)}
+.kn.gross{background:var(--druck);color:#fff;font-size:1.25em}
+.kn.leise{border-color:transparent;background:#ffffff80}
+.kn:disabled{opacity:.45;cursor:default}
+.link{background:none;border:0;padding:.4em 0;text-decoration:underline;text-underline-offset:.2em}
+.kugel{--f:var(--n);display:inline-grid;place-items:center;width:var(--k,2.6em);height:var(--k,2.6em);border-radius:50%;flex:none;background:radial-gradient(circle at 34% 26%,#fff9 0 6%,transparent 26%),var(--f);box-shadow:inset -.12em -.18em .5em #0004}
+.kugel>span{display:grid;place-items:center;align-content:center;width:66%;height:66%;border-radius:50%;background:#fff;font:400 calc(var(--k,2.6em)*.31)/1 var(--kopf);color:var(--druck)}
+.kugel b{font:700 .45em/1 var(--text)}
+.s0{--f:var(--b)}.s1{--f:var(--i)}.s2{--f:var(--n)}.s3{--f:var(--g)}.s4{--f:var(--o)}
+.kugel.rollt{animation:roll .7s cubic-bezier(.2,.8,.3,1)}
+@keyframes roll{from{transform:translateX(-130%) rotate(-400deg)}}
+.mb{display:inline-grid;grid-template-columns:repeat(5,1fr);gap:1px;width:2.4em;height:2.4em;flex:none;background:var(--druck);border:1px solid var(--druck)}
+.mb i{background:#fff}.mb i.an{background:var(--rot)}.mb.leer{background:none;border-style:dashed}
+.papier0{--p:#fff}.papier1{--p:var(--gelb)}.papier2{--p:var(--mint)}.papier3{--p:var(--himmel)}
+.tinte0{--t:#e8307a}.tinte1{--t:#3478f0}.tinte2{--t:#16a05a}.tinte3{--t:#f07800}.tinte4{--t:#9a45d8}.tinte5{--t:#e02f2f}
+.karte{background:var(--p,#fff);border:3px solid var(--druck);padding:0;overflow:hidden;color:var(--druck)}
+.feldkopf{display:grid;grid-template-columns:repeat(5,1fr);background:var(--druck);color:#fff;text-align:center;font-family:var(--kopf)}
+.feldkopf b{font-weight:400}
+.zahlen{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--druck)}
+.zahlen>*{display:grid;place-items:center;background:var(--p,#fff);border:0;padding:0;font-weight:700;position:relative;isolation:isolate;opacity:1;color:inherit}
+/* Stempelabdruck: etwas unrund, Zahl bleibt lesbar */
+.zahlen .st::before{content:'';position:absolute;z-index:-1;height:86%;aspect-ratio:1;border-radius:48% 52% 55% 45%/52% 46% 54% 48%;background:radial-gradient(circle,color-mix(in srgb,var(--t) 58%,transparent) 0 55%,color-mix(in srgb,var(--t) 82%,transparent) 68%)}
+.zahlen>:nth-child(3n)::before{transform:rotate(70deg) translate(3%,2%)}.zahlen>:nth-child(4n)::before{transform:rotate(200deg) translate(-3%,3%)}
+#meldung{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);background:var(--druck);color:#fff;padding:.6em 1.1em;border-radius:10px;font-weight:700;z-index:30;transition:transform .2s;max-width:92vw;text-align:center;visibility:hidden}
+#meldung.an{transform:translate(-50%,0);visibility:visible}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

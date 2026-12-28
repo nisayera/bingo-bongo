@@ -1,0 +1,43 @@
+body{font-size:clamp(15px,1.15vw,28px);min-height:100vh;display:flex;flex-direction:column;padding:0 2vw 2vh}
+#kopf{display:flex;align-items:center;gap:1.2em;padding:1.4vh 0}#kopf h1{font-size:1.7em}#kopf p{font-weight:700}#kopf div{margin-left:auto;display:flex;align-items:center;gap:.6em}
+.topf{background:var(--gelb);padding:.4em .8em;border-radius:10px;margin-right:.4em}
+main{flex:1;display:grid;gap:1.6vw}
+main h2{font-size:1.5em;margin-bottom:.5em}
+#lobby{grid-template-columns:1.15fr 1fr;grid-template-rows:auto 1fr}
+#qr,#einst{background:var(--papier);border:3px solid var(--druck);padding:1.4em}
+#qr{display:flex;gap:1.6em;align-items:center}#qr .code{width:min(19vw,40vh);flex:none}#qr svg{display:block;width:100%;height:auto}
+#qr h2{font-size:2em}.raum{font-size:1.3em;margin:.6em 0}.raum b{letter-spacing:.12em}#qr a{color:inherit}
+#einst{grid-column:2;grid-row:1/3;align-self:start}#leute{grid-column:1}
+#leute ul{display:flex;flex-wrap:wrap;gap:.5em;margin-bottom:1em}
+#leute li{display:flex;align-items:center;gap:.55em;background:#ffffff80;padding:.4em .7em;border-radius:10px}#leute li.hat{background:#fff}
+.stapel{display:flex;gap:.2em}.stapel i{width:.9em;height:1.1em;background:var(--p);border:2px solid var(--druck)}
+.netz{width:.6em;height:.6em;border-radius:50%;border:2px solid var(--druck);flex:none}.netz.an{background:var(--g)}
+.mini{background:none;border:2px solid var(--druck);border-radius:8px;padding:.05em .5em;font-weight:700}
+.stufen>div{display:grid;grid-template-columns:auto 8em 1fr;gap:.9em;align-items:center;margin-bottom:.6em}.stufen span:not(.mb){font-weight:700}
+.felder{display:grid;grid-template-columns:1fr 1fr;gap:.8em 1.2em;margin:1.2em 0}.feld>span{display:block;font-weight:600}
+select{width:100%;padding:.4em .5em;background:#fff;border:2px solid var(--druck);border-radius:8px;font-weight:700}
+.haken{display:flex;gap:.5em;align-items:center}.haken input{width:1.2em;height:1.2em;accent-color:var(--druck)}
+#einst>.link,.frage{margin-top:.6em}
+#spiel{grid-template-columns:minmax(0,27vw) minmax(0,1fr);grid-template-rows:auto 1fr;align-items:start}
+#jetzt{display:grid;place-items:center;min-height:min(27vw,52vh)}.riese{--k:min(26vw,50vh)}
+.warte{font:400 1.6em/1.3 var(--kopf);text-align:center}
+#tafel{display:grid;gap:.45vw}#tafel div{display:grid;grid-template-columns:repeat(16,1fr);gap:.35vw}
+#tafel b,#tafel span{display:grid;place-items:center;height:min(5.1vw,9.6vh);font-size:min(2vw,3.8vh);font-weight:700;border-radius:8px}
+#tafel b{font-family:var(--kopf);font-weight:400;background:var(--f);color:#fff}
+#tafel span{background:#ffffff66;color:#1a215099}#tafel .da{background:var(--f);color:#fff}#tafel .neu{outline:.3vw solid var(--druck);outline-offset:.08vw}
+#ziele li,.sieger li{display:flex;gap:.8em;align-items:center;padding:.5em .7em;border:3px solid transparent}#ziele li.jetzt{background:#fff;border-color:var(--druck)}
+#ziele b,.sieger b{display:block;font-size:1.25em;line-height:1.15}#ziele .mb,.sieger .mb{width:3em;height:3em}.weg .mb{opacity:.45}
+.letzte{display:flex;align-items:center;gap:.6em;--k:4em;min-height:4em}.letzte span:last-child{margin-left:auto;font-weight:700}
+.tasten{display:flex;flex-wrap:wrap;gap:.6em;margin:1em 0}
+.spieler{display:flex;flex-wrap:wrap;gap:.4em}.spieler li{display:flex;align-items:center;gap:.4em;background:#ffffff80;padding:.25em .7em;border-radius:8px}.spieler .heiss{background:var(--gelb)}
+#ende{grid-template-columns:1fr 1fr;align-items:start;padding-top:3vh}.sieger{margin-bottom:1.4em}.sieger{font-size:1.2em}
+.konten{background:#fff;border:3px solid var(--druck);max-width:32em}.konten li{display:flex;justify-content:space-between;padding:.4em .9em;font-size:1.2em}.konten li+li{border-top:1px solid var(--druck)}.minus{color:var(--rot)}
+h3{margin:1.2em 0 .3em;font-size:1.2em}.quitt li{font-size:1.15em}
+#jubel{position:fixed;inset:0;background:var(--gelb);display:grid;place-items:center;z-index:20;text-align:center;overflow:auto;padding:2vh 2vw}
+#jubel h2{font-size:min(8vw,15vh)}.wer{font-size:2.2em;font-weight:700}
+.karten{display:flex;justify-content:center;gap:2vw;margin:2.5vh 0}
+#jubel .karte{width:min(24vw,40vh)}#jubel .feldkopf{font-size:1.6em}#jubel .zahlen span{height:min(4.3vw,7vh);font-size:min(1.9vw,3.4vh)}
+#jubel .zahlen span:not(.win){color:#1a215077}#jubel .zahlen span:not(.win)::before{opacity:.25}
+figcaption{font-weight:700;padding:.2em;border-top:3px solid var(--druck)}
+.frist{height:14px;background:#fff;border:3px solid var(--druck);max-width:30em;margin:0 auto .8em}.frist i{display:block;height:100%;background:var(--rot);transform-origin:left;animation:frist 6s linear forwards}@keyframes frist{to{transform:scaleX(0)}}
+@media(max-width:900px){body{padding:0 16px 24px}#lobby,#spiel,#ende{grid-template-columns:minmax(0,1fr);grid-template-rows:none}#einst,#leute{grid-column:1;grid-row:auto}#qr{flex-wrap:wrap}#qr .code{width:200px}#kopf{flex-wrap:wrap}}

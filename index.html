@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Bingo-Abend</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bingo für den PC oder Fernseher. Alle spielen mit dem eigenen Handy mit.">
+<meta name="theme-color" content="#ffb9cb">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23e5383b'/><circle cx='16' cy='16' r='9' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Bowlby+One&display=swap">
+<link rel="stylesheet" href="basis.css">
+<link rel="stylesheet" href="pc.css">
+</head>
+<body>
+<header id="kopf"></header>
+<main id="lobby" hidden>
+  <section id="qr"></section>
+  <section id="leute"></section>
+  <section id="einst"></section>
+</main>
+<main id="spiel" hidden>
+  <section id="jetzt"></section>
+  <section id="tafel"></section>
+  <section id="ziele"></section>
+  <section id="runde"></section>
+</main>
+<main id="ende" hidden></main>
+<div id="jubel" hidden></div>
+<div id="meldung" role="status" aria-live="polite"></div>
+<noscript>Das Spiel braucht JavaScript.</noscript>
+<script src="vendor/peerjs.min.js"></script>
+<script src="vendor/qrcode.js"></script>
+<script src="regeln.js"></script>
+<script src="ton.js"></script>
+<script src="pc.js"></script>
+<script src="tisch.js"></script>
+<script>SPIEL.start(); if (HANDY) HANDY.start();</script>
+</body>
+</html>

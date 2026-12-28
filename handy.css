@@ -1,0 +1,20 @@
+body{min-height:100dvh;display:flex;flex-direction:column;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#oben{position:sticky;top:0;z-index:5;background:var(--rosa);padding:max(8px,env(safe-area-inset-top)) 16px 8px}#oben:empty,#unten:empty{display:none}
+#mitte{flex:1;padding:8px 16px 16px;width:100%;max-width:560px;margin:0 auto}
+#mitte h1{font-size:1.5rem;margin-bottom:.3em}
+#unten{position:sticky;bottom:0;z-index:5;background:var(--rosa);padding:10px 16px max(12px,env(safe-area-inset-bottom));text-align:center}
+.leiste{display:flex;justify-content:space-between;font-weight:600}.funk{background:var(--druck);color:#fff;padding:.3em .7em;border-radius:8px}
+.blatt{background:#fff;border:3px solid var(--druck);padding:24px 20px;margin-top:6vh}.blatt form{display:grid;gap:12px;margin:18px 0}.blatt ul{margin-top:12px}
+input{width:100%;padding:.55em .7em;border:3px solid var(--druck);border-radius:10px;font-size:1.3rem;font-weight:700;background:#fff}
+#code{text-transform:uppercase;letter-spacing:.15em}
+.frei{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.auswahl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 6px}
+.klein{position:relative;font-size:15px;transition:transform .15s}.klein .feldkopf{font-size:13px;padding:2px 0}.klein .zahlen span{height:27px}
+.klein.meins{outline:5px solid var(--rot);outline-offset:0}.klein::after{content:'Nehmen';display:block;border-top:3px solid var(--druck);background:#fff;font-weight:700;padding:3px}.klein.meins::after{content:'Deine Karte';background:var(--rot);color:#fff}
+.ball{display:flex;align-items:center;gap:8px;min-height:78px;--k:44px;overflow:hidden}.mittel{--k:76px}.ball p{font-weight:700}
+.ziel{display:flex;gap:10px;align-items:center;line-height:1.2;margin-top:4px}.ziel b{display:block;font-size:1.15rem}
+#mitte>.karte{margin-bottom:14px}#mitte>.karte .feldkopf{font-size:18px}#mitte>.karte .zahlen button{height:46px;font-size:22px}#mitte>.karte .zahlen button:nth-child(13){font-size:15px}
+.bingo{width:100%;background:var(--rot);color:#fff;font:400 1.7rem/1.2 var(--kopf);padding:.4em}.bingo:disabled{font:700 1.1rem/1.4 var(--text)}
+.stand{font-weight:700;font-size:1.1rem;margin-bottom:4px}
+#meldung{bottom:110px;width:max-content}
+summary{padding:.4em 0;font-weight:600}
